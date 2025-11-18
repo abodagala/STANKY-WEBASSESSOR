@@ -1,0 +1,71 @@
+
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<style>
+    body {
+        background: #0a0f1f;
+        color: #d9e1ff;
+        font-family: 'Cairo', sans-serif;
+        padding: 30px;
+        line-height: 1.7;
+    }
+    .section {
+        background: rgba(30, 0, 60, 0.45);
+        border: 1px solid #8700b8;
+        border-radius: 12px;
+        padding: 15px;
+        margin-bottom: 25px;
+    }
+    h1 {
+        color: #8a2be2;
+        text-align: center;
+        text-shadow: 0 0 12px #ff00ff;
+        margin-bottom: 20px;
+    }
+    .ok { color: #7dff7d; }
+    .warn { color: #ffd95e; }
+    .bad { color: #ff6b6b; }
+    li::before {
+        content: "✦ ";
+        color: #ff60ff;
+    }
+    a { color: #8ab4ff; }
+    </style>
+<title>STANKY-WebAssessor Report</title>
+</head>
+<body>
+
+
+<pre style="color:#4deeff; text-align:center;">
+   ███████╗████████╗ █████╗ ███╗   ██╗██╗  ██╗██╗   ██╗
+   ██╔════╝╚══██╔══╝██╔══██╗████╗  ██║██║ ██╔╝╚██╗ ██╔╝
+   ███████╗   ██║   ███████║██╔██╗ ██║█████╔╝  ╚████╔╝
+   ╚════██║   ██║   ██╔══██║██║╚██╗██║██╔═██╗   ╚██╔╝
+   ███████║   ██║   ██║  ██║██║ ╚████║██║  ██╗   ██║
+   ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝   ╚═╝
+</pre>
+
+
+<h1>تقرير STANKY-WebAssessor — Cyberpunk Edition</h1>
+
+<div class="section">
+<b>الرابط:</b> https://ar.airbnb.com/<br>
+<b>HTTPS:</b> <span class='ok'>مفعل</span><br>
+<b>التقييم:</b> عالي (11)
+</div>
+
+<div class='section'>
+<h2>هل الموقع Single-Page Application؟</h2>
+<b>SPA:</b> <span class='warn'>لا</span>
+</div>
+<div class='section'><h2>مؤشرات OWASP Top 10</h2><ul>
+<li class='warn'>
+⚠ <b>A05: Security Misconfiguration</b><br>
+• الخطورة: متوسط<br>
+• الوصف: الخادم يكشف نوعه/نسخته مما يساعد المهاجم.<br>
+• التوصية: أخفِ Banner الخادم من الإعدادات.<br>
+🔗 <a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/" target="_blank">رابط OWASP الرسمي</a><br>
+🌙 <a href="https://cybertalents.com/blog/security-misconfiguration-ar" target="_blank">شرح عربي</a>
+</li>
+<li class='warn'>⚠ Sensitive keywords found in body</li><li class='warn'>⚠ Admin-related content detected</li><li class='warn'>⚠ Log file reference exposed</li></ul></div>

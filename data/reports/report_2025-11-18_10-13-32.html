@@ -1,0 +1,109 @@
+
+<html lang='ar' dir='rtl'>
+<head>
+<meta charset='UTF-8'>
+<style>
+    body {
+        background: #0a0f1f;
+        color: #d9e1ff;
+        font-family: 'Cairo', sans-serif;
+        padding: 30px;
+        line-height: 1.7;
+    }
+    .section {
+        background: rgba(30, 0, 60, 0.45);
+        border: 1px solid #8700b8;
+        border-radius: 12px;
+        padding: 20px;
+        margin-bottom: 30px;
+    }
+    h1, h2 {
+        color: #a34bff;
+        text-shadow: 0 0 12px #ff00ff;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+        font-size: 16px;
+    }
+    th {
+        background: #2d004d;
+        padding: 8px;
+        border: 1px solid #7645c7;
+        color: #ffccff;
+    }
+    td {
+        padding: 8px;
+        border: 1px solid #7645c7;
+    }
+    a { color: #8ab4ff; }
+    </style>
+<title>STANKY-WebAssessor Report</title>
+</head>
+<body>
+
+<pre style="color:#4deeff;text-align:center;">
+   ███████╗████████╗ █████╗ ███╗   ██╗██╗  ██╗██╗   ██╗
+   ██╔════╝╚══██╔══╝██╔══██╗████╗  ██║██║ ██╔╝╚██╗ ██╔╝
+   ███████╗   ██║   ███████║██╔██╗ ██║█████╔╝  ╚████╔╝
+   ╚════██║   ██║   ██╔══██║██║╚██╗██║██╔═██╗   ╚██╔╝
+   ███████║   ██║   ██║  ██║██║ ╚████║██║  ██╗   ██║
+   ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝   ╚═╝
+</pre>
+
+
+<h1>تقرير STANKY-WebAssessor — Cyberpunk Edition</h1>
+
+<div class='section'>
+<b>الرابط:</b> https://ar.airbnb.com/<br>
+<b>HTTPS:</b> <span style='color:#7dff7d'>مفعل</span><br>
+<b>عدد الصفحات التي تم زحفها:</b> 40<br>
+<b>مستوى التقييم:</b> عالي (12)
+</div>
+
+<div class='section'>
+<h2>مؤشرات OWASP Top 10</h2>
+<table>
+<tr><th>المعرف</th><th>النوع</th><th>الخطورة</th></tr>
+
+<tr>
+<td>A05</td>
+<td>Security Misconfiguration</td>
+<td style="color:#ffd95e;font-weight:bold;">medium</td>
+</tr>
+<tr>
+<td>A02</td>
+<td>Sensitive Data Exposure</td>
+<td style="color:#ff4d4d;font-weight:bold;">high</td>
+</tr>
+<tr>
+<td>A07</td>
+<td>Identification & Authentication Failures</td>
+<td style="color:#ffd95e;font-weight:bold;">medium</td>
+</tr>
+<tr>
+<td>A09</td>
+<td>Security Logging & Monitoring Failures</td>
+<td style="color:#7dff7d;font-weight:bold;">low</td>
+</tr></table></div>
+<div class='section'>
+<h2>SQL Injection (Passive Check)</h2>
+<table>
+<tr><th>الحالة</th><th>الدليل</th></tr>
+<tr><td colspan='2' style='color:#7dff7d'>✔ لا توجد مؤشرات SQL</td></tr></table></div>
+<div class='section'>
+<h2>XSS (Reflection Check)</h2>
+<table>
+<tr><th>الحالة</th><th>الإنعكاسات</th></tr>
+<tr><td style='color:#ffd95e;font-weight:bold;'>محتمل</td><td>انعكاس محتوى مشبوه: <script><br>انعكاس محتوى مشبوه: </script><br>انعكاس محتوى مشبوه: <img<br>انعكاس محتوى مشبوه: <svg<br>وجود JavaScript محتمل عبر النمط: <script>.*?</script><br>وجود JavaScript محتمل عبر النمط: on[a-z]+=.*?</td></tr></table></div>
+<div class='section'>
+<h2>تقنيات الموقع</h2>
+<table>
+<tr><th>العنصر</th><th>القيمة</th></tr>
+<tr><td>REST API</td><td>True</td></tr><tr><td>GraphQL API</td><td>False</td></tr><tr><td>SPA</td><td>لا</td></tr><tr><td>CORS</td><td>None</td></tr><tr><td>GraphQL Enabled</td><td>None</td></tr></table></div>
+<div class='section'>
+<h2>Exploit-DB Fingerprints</h2>
+<table>
+<tr><th>التقنية</th><th>النسخة</th><th>CVE</th><th>الوصف</th></tr>
+<tr><td colspan='4' style='color:#7dff7d'>✔ لا توجد ثغرات Exploit-DB معروفة</td></tr></table></div>

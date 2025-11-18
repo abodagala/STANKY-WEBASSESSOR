@@ -1,0 +1,92 @@
+
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<style>
+    body {
+        background: #0a0f1f;
+        color: #d9e1ff;
+        font-family: 'Cairo', sans-serif;
+        padding: 30px;
+        line-height: 1.7;
+    }
+    .section {
+        background: rgba(30, 0, 60, 0.45);
+        border: 1px solid #8700b8;
+        border-radius: 12px;
+        padding: 15px;
+        margin-bottom: 25px;
+    }
+    h1 {
+        color: #8a2be2;
+        text-align: center;
+        text-shadow: 0 0 12px #ff00ff;
+        margin-bottom: 20px;
+    }
+    .ok { color: #7dff7d; }
+    .warn { color: #ffd95e; }
+    .bad { color: #ff6b6b; }
+    li::before {
+        content: "✦ ";
+        color: #ff60ff;
+    }
+    </style>
+<title>STANKY-WebAssessor Report</title>
+</head>
+<body>
+
+
+<pre style="color:#4deeff; text-align:center;">
+   ███████╗████████╗ █████╗ ███╗   ██╗██╗  ██╗██╗   ██╗
+   ██╔════╝╚══██╔══╝██╔══██╗████╗  ██║██║ ██╔╝╚██╗ ██╔╝
+   ███████╗   ██║   ███████║██╔██╗ ██║█████╔╝  ╚████╔╝
+   ╚════██║   ██║   ██╔══██║██║╚██╗██║██╔═██╗   ╚██╔╝
+   ███████║   ██║   ██║  ██║██║ ╚████║██║  ██╗   ██║
+   ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝   ╚═╝
+</pre>
+
+
+<h1>تقرير STANKY-WebAssessor — Cyberpunk Edition</h1>
+
+<div class="section">
+<b>الرابط:</b> https://ar.airbnb.com/<br>
+<b>HTTPS:</b> <span class='ok'>مفعل</span><br>
+<b>التقييم:</b> منخفض (2)
+</div>
+<div class='section'><h2>مؤشرات OWASP Top 10</h2><ul>
+<li class='warn'>
+⚠ <b>A05 — Security Misconfiguration</b><br>
+• الخطورة: متوسط<br>
+• الوصف: الخادم يكشف نوعه أو نسخته مما يساعد المهاجم.<br>
+• التوصية: أخفِ Banner الخادم من الإعدادات.<br>
+🔗 <a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/" target="_blank">رابط OWASP الرسمي</a><br>
+🌙 <a href="https://cybertalents.com/blog/security-misconfiguration-ar" target="_blank">شرح عربي</a>
+</li>
+
+<li class='warn'>
+⚠ <b>A02 — Sensitive Data Exposure</b><br>
+• الخطورة: عالي<br>
+• الوصف: تم العثور على كلمات حساسة أو بيانات قابلة للكشف.<br>
+• التوصية: تجنب وضع بيانات حساسة داخل HTML.<br>
+🔗 <a href="https://owasp.org/Top10/A02_2021-Cryptographic_Failures/" target="_blank">رابط OWASP الرسمي</a><br>
+🌙 <a href="https://infosec4arab.net/owasp-top-10-a02/" target="_blank">شرح عربي</a>
+</li>
+
+<li class='warn'>
+⚠ <b>A07 — Identification & Authentication Failures</b><br>
+• الخطورة: متوسط<br>
+• الوصف: وجود كلمات أو صفحات تخص الأدمن.<br>
+• التوصية: استخدم MFA + حماية IP.<br>
+🔗 <a href="https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/" target="_blank">رابط OWASP الرسمي</a><br>
+🌙 <a href="https://infosec4arab.net/owasp-top-10-a07/" target="_blank">شرح عربي</a>
+</li>
+
+<li class='warn'>
+⚠ <b>A09 — Security Logging & Monitoring Failures</b><br>
+• الخطورة: منخفض<br>
+• الوصف: تم اكتشاف إشارات لسجلات أو Debug.<br>
+• التوصية: أغلق عرض السجلات على الويب.<br>
+🔗 <a href="https://owasp.org/Top10/A09_2021-Security_Logging_and_Monitoring_Failures/" target="_blank">رابط OWASP الرسمي</a><br>
+🌙 <a href="https://cybertalents.com/blog/security-logging-monitoring-failures-ar" target="_blank">شرح عربي</a>
+</li>
+</ul></div>

@@ -1,0 +1,123 @@
+
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>STANKY-WebAssessor Cyberpunk Report</title>
+<style>
+    body {
+        background: #0a0f1f;
+        color: #d9e1ff;
+        font-family: 'Cairo', sans-serif;
+        padding: 30px;
+        line-height: 1.7;
+    }
+    h1 {
+        color: #8a2be2;
+        text-align: center;
+        text-shadow: 0 0 12px #ff00ff;
+        margin-bottom: 20px;
+    }
+    .section {
+        background: rgba(30, 0, 60, 0.45);
+        border: 1px solid #8700b8;
+        border-radius: 12px;
+        padding: 15px;
+        margin-bottom: 25px;
+        box-shadow: 0 0 18px #5a009e;
+    }
+    .section h2 {
+        color: #ff00ff;
+        margin-bottom: 10px;
+        text-shadow: 0 0 8px #ff00ff;
+    }
+    ul {
+        list-style: none;
+        padding-right: 10px;
+    }
+    li::before {
+        content: "✦ ";
+        color: #ff60ff;
+    }
+    a {
+        color: #91a7ff;
+        text-decoration: none;
+    }
+    a:hover {
+        color: #ff61ff;
+        text-shadow: 0 0 6px #ff00ff;
+    }
+    pre {
+        direction:ltr;
+        white-space:pre;
+        text-align:center;
+    }
+    .ok { color: #7dff7d; }
+    .warn { color: #ffd95e; }
+    .bad { color: #ff6b6b; }
+    </style>
+</head>
+<body>
+
+
+<pre style="
+color:#4deeff;
+font-size:14px;
+text-align:center;
+direction:ltr;
+white-space:pre;
+text-shadow:0 0 8px #00eaff;
+margin-bottom: 30px;
+">
+   ███████╗████████╗ █████╗ ███╗   ██╗██╗  ██╗██╗   ██╗
+   ██╔════╝╚══██╔══╝██╔══██╗████╗  ██║██║ ██╔╝╚██╗ ██╔╝
+   ███████╗   ██║   ███████║██╔██╗ ██║█████╔╝  ╚████╔╝
+   ╚════██║   ██║   ██╔══██║██║╚██╗██║██╔═██╗   ╚██╔╝
+   ███████║   ██║   ██║  ██║██║ ╚████║██║  ██╗   ██║
+   ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝   ╚═╝
+
+            STANKY-WebAssessor (Defensive-Only)
+     Legal Web Security Configuration & Analysis Framework
+</pre>
+
+
+<h1>تقرير STANKY-WebAssessor — Cyberpunk Edition</h1>
+
+<div class="section">
+<h2>معلومات عامة</h2>
+<p><b>الرابط:</b> https://ar.airbnb.com/</p>
+<p><b>HTTPS:</b> <span class='ok'>مفعل</span></p>
+<p><b>التقييم العام:</b> متوسط (6)</p>
+</div>
+
+<div class="section">
+<h2>الهيدرز الأمنية</h2>
+<ul>
+<li><b>Content-Security-Policy</b>: <span class='warn'>present</span> — </li><li><b>X-Frame-Options</b>: <span class='warn'>present</span> — </li><li><b>Strict-Transport-Security</b>: <span class='warn'>present</span> — </li><li><b>X-Content-Type-Options</b>: <span class='warn'>present</span> — </li><li><b>Referrer-Policy</b>: <span class='warn'>missing</span> — يقلل تسريب المعلومات في الروابط</li><li><b>Server</b>: <span class='warn'>exposed</span> — يفضل إخفاء تفاصيل الخادم</li></ul></div>
+<div class="section">
+<h2>التقنيات المكتشفة</h2>
+<ul>
+<li>react: <span class='bad'>لا</span></li><li>vue: <span class='bad'>لا</span></li><li>angular: <span class='bad'>لا</span></li><li>jquery: <span class='bad'>لا</span></li><li>bootstrap: <span class='ok'>نعم</span></li><li>server: <span class='ok'>نعم</span></li><li>x_powered_by: <span class='bad'>لا</span></li></ul></div>
+<div class="section">
+<h2>واجهات API</h2>
+<ul>
+<li>REST API: <span class=ok>نعم</span></li><li>GraphQL: <span class=bad>لا</span></li></ul></div>
+<div class="section">
+<h2>احتمالية SQL Injection (Passive)</h2>
+<ul>
+<li class='ok'>✔ لا توجد مؤشرات SQL Injection</li></ul></div>
+<div class="section">
+<h2>احتمالية XSS (Passive)</h2>
+<ul>
+<li class='bad'>⚠ احتمالية XSS مرتفعة</li><li>انعكاس محتوى مشبوه: <script></li><li>انعكاس محتوى مشبوه: </script></li><li>انعكاس محتوى مشبوه: <img</li><li>انعكاس محتوى مشبوه: <svg</li><li>وجود JavaScript محتمل عبر النمط: <script>.*?</script></li><li>وجود JavaScript محتمل عبر النمط: on[a-z]+=.*?</li></ul></div>
+<div class="section">
+<h2>مؤشرات OWASP Top 10 (تحليل متقدم)</h2>
+<ul>
+<li class='warn'>⚠ Server header exposed: nginx</li><li class='warn'>⚠ Sensitive keywords found in body</li><li class='warn'>⚠ Admin-related content detected</li><li class='warn'>⚠ Log file reference exposed</li></ul></div>
+<div class="section">
+<h2>فحص Exploit-DB (تحليل سلبي)</h2>
+<ul>
+<li class='ok'>✔ لا توجد ثغرات Exploit-DB مطابقة</li></ul></div>
+<div class="section">
+<h2>صفحات الزاحف</h2>
+<ul>
+<li>https://ar.airbnb.com/ — <span class='ok'>200</span></li><li>https://ar.airbnb.com/#site-content — <span class='ok'>200</span></li><li>https://ar.airbnb.com/homes — <span class='ok'>200</span></li><li>https://ar.airbnb.com/experiences — <span class='ok'>200</span></li><li>https://ar.airbnb.com/services — <span class='ok'>200</span></li><li>https://ar.airbnb.com/#guest-header-become-a-host-menu — <span class='ok'>200</span></li><li>https://ar.airbnb.com/#simple-header-locale-menu-combined — <span class='ok'>200</span></li><li>https://ar.airbnb.com/#guest-header-dropdownmenu — <span class='ok'>200</span></li><li>https://ar.airbnb.com/help — <span class='ok'>200</span></li><li>https://ar.airbnb.com/co-hosts/home — <span class='ok'>200</span></li><li>https://ar.airbnb.com/signup_login — <span class='ok'>200</span></li><li>https://ar.airbnb.com/s/%D9%83%D9%8A%D8%A8-%D8%AA%D8%A7%D9%88%D9%86/homes?place_id=ChIJ1-4miA9QzB0Rh6ooKPzhf2g&refinement_paths%5B%5D=%2Fhomes&flexible_trip_lengths%5B%5D=weekend_trip&date_picker_type=FLEXIBLE_DATES&search_type=HOMEPAGE_CAROUSEL_CLICK — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/22003096?check_in=2026-05-07&check_out=2026-05-09&photo_id=1775175257&source_impression_id=p3_1763298427_P3MG9qXTGP7WyG6-&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/39285247?check_in=2026-04-16&check_out=2026-04-18&photo_id=922592410&source_impression_id=p3_1763298427_P3f-BBxMF3j3tIxM&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/25178105?check_in=2026-05-14&check_out=2026-05-16&photo_id=1076956767&source_impression_id=p3_1763298427_P3S2wg6ZiisZL4hH&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/964211088547345004?check_in=2026-04-02&check_out=2026-04-04&photo_id=1979953179&source_impression_id=p3_1763298427_P3EN494_-8VxziAo&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/49848588?check_in=2025-12-04&check_out=2025-12-06&photo_id=2380297287&source_impression_id=p3_1763298427_P3Yw_1e7ewgy5tE0&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/1511581978022368313?check_in=2025-11-27&check_out=2025-11-29&photo_id=2337758764&source_impression_id=p3_1763298427_P3IZ2fXRV_1bR76B&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/1511772424253402455?check_in=2025-11-27&check_out=2025-11-29&photo_id=2393307305&source_impression_id=p3_1763298427_P3sXs9TWNLuiKsjm&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/864908342967683944?check_in=2026-03-12&check_out=2026-03-14&photo_id=1627980341&source_impression_id=p3_1763298427_P3_-MMTgoKyLSbhu&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/s/%D9%84%D9%86%D8%AF%D9%86/homes?place_id=ChIJdd4hrwug2EcRmSrV3Vo6llI&refinement_paths%5B%5D=%2Fhomes&date_picker_type=FLEXIBLE_DATES&flexible_trip_lengths%5B%5D=WEEKEND_TRIP&flexible_trip_dates%5B%5D=december&search_type=HOMEPAGE_CAROUSEL_CLICK — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/6968345?check_in=2025-12-11&check_out=2025-12-13&photo_id=49233760&source_impression_id=p3_1763298427_P3jouAgXi9GYkM6E&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/38866112?check_in=2025-12-18&check_out=2025-12-20&photo_id=2391184538&source_impression_id=p3_1763298427_P38BzfmeHM2nV_aO&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/1251574207131987439?check_in=2025-12-25&check_out=2025-12-27&photo_id=1998501613&source_impression_id=p3_1763298427_P3FY4zfWkZ70auF-&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/11381983?check_in=2025-12-25&check_out=2025-12-27&photo_id=394774454&source_impression_id=p3_1763298427_P3FUMqQ-LMUAOAhi&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/26038269?check_in=2025-12-18&check_out=2025-12-20&photo_id=2022848901&source_impression_id=p3_1763298427_P31sHjOA66hOAizl&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/2524440?check_in=2025-12-18&check_out=2025-12-20&photo_id=1638533568&source_impression_id=p3_1763298427_P3ZyuMMMmp6ixNm0&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/1498452718387880682?check_in=2025-12-18&check_out=2025-12-20&photo_id=2314006851&source_impression_id=p3_1763298427_P3D1CoHGd_Udv4hO&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/1396669506787422414?check_in=2025-12-11&check_out=2025-12-13&photo_id=2345934538&source_impression_id=p3_1763298427_P3JTwkLfUj1q_kxu&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/s/%D9%84%D9%8A%D9%83%D9%91%D9%8A/homes?place_id=ChIJZ0PH9V33OxARSs3B1vl9fmo&refinement_paths%5B%5D=%2Fhomes&flexible_trip_lengths%5B%5D=weekend_trip&date_picker_type=FLEXIBLE_DATES&search_type=HOMEPAGE_CAROUSEL_CLICK — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/1319261893525042122?check_in=2025-11-27&check_out=2025-11-29&photo_id=2055636146&source_impression_id=p3_1763298427_P3ShBAIH6rxUgZj5&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/1486171080052513507?check_in=2026-02-26&check_out=2026-02-28&photo_id=2352537061&source_impression_id=p3_1763298427_P32wSsVaJR2kgKhb&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/1479789413687713251?check_in=2025-11-27&check_out=2025-11-29&photo_id=2335230424&source_impression_id=p3_1763298427_P3SGF8qUjCT4dD3t&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/1430418449530831549?check_in=2025-11-20&check_out=2025-11-22&photo_id=2189689656&source_impression_id=p3_1763298427_P3xzm2kxE1nXl6GQ&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/1429203224282468504?check_in=2025-11-27&check_out=2025-11-29&photo_id=2187642813&source_impression_id=p3_1763298427_P3YrwylgznnlSVnb&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/1151260449284139679?check_in=2025-11-27&check_out=2025-11-29&photo_id=1901275746&source_impression_id=p3_1763298427_P3nOats4KLHOffds&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/1371532698435952989?check_in=2025-12-04&check_out=2025-12-06&photo_id=2102904394&source_impression_id=p3_1763298427_P3csA36Snv6Ze9-2&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/1401345648668914893?check_in=2025-11-20&check_out=2025-11-22&photo_id=2142125888&source_impression_id=p3_1763298427_P3Qn5oIYitPofVi4&previous_page_section_name=1000 — <span class='ok'>200</span></li><li>https://ar.airbnb.com/s/%D9%86%D9%8A%D8%B1%D9%88%D8%A8%D9%8A/homes?place_id=ChIJp0lN2HIRLxgRTJKXslQCz_c&refinement_paths%5B%5D=%2Fhomes&date_picker_type=FLEXIBLE_DATES&flexible_trip_lengths%5B%5D=WEEKEND_TRIP&flexible_trip_dates%5B%5D=december&search_type=HOMEPAGE_CAROUSEL_CLICK — <span class='ok'>200</span></li><li>https://ar.airbnb.com/rooms/1535571569264326823?check_in=2025-12-11&check_out=2025-12-13&photo_id=2376338538&source_impression_id=p3_1763298427_P3xOwkB7iGLGfzyl&previous_page_section_name=1000 — <span class='ok'>200</span></li></ul></div></body></html>

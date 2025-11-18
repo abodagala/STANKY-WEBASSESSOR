@@ -1,0 +1,123 @@
+
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>STANKY-WebAssessor Cyberpunk Report</title>
+<style>
+    body {
+        background: #0a0f1f;
+        color: #d9e1ff;
+        font-family: 'Cairo', sans-serif;
+        padding: 30px;
+        line-height: 1.7;
+    }
+    h1 {
+        color: #8a2be2;
+        text-align: center;
+        text-shadow: 0 0 12px #ff00ff;
+        margin-bottom: 20px;
+    }
+    .section {
+        background: rgba(30, 0, 60, 0.45);
+        border: 1px solid #8700b8;
+        border-radius: 12px;
+        padding: 15px;
+        margin-bottom: 25px;
+        box-shadow: 0 0 18px #5a009e;
+    }
+    .section h2 {
+        color: #ff00ff;
+        margin-bottom: 10px;
+        text-shadow: 0 0 8px #ff00ff;
+    }
+    ul {
+        list-style: none;
+        padding-right: 10px;
+    }
+    li::before {
+        content: "✦ ";
+        color: #ff60ff;
+    }
+    a {
+        color: #91a7ff;
+        text-decoration: none;
+    }
+    a:hover {
+        color: #ff61ff;
+        text-shadow: 0 0 6px #ff00ff;
+    }
+    pre {
+        direction:ltr;
+        white-space:pre;
+        text-align:center;
+    }
+    .ok { color: #7dff7d; }
+    .warn { color: #ffd95e; }
+    .bad { color: #ff6b6b; }
+    </style>
+</head>
+<body>
+
+
+<pre style="
+color:#4deeff;
+font-size:14px;
+text-align:center;
+direction:ltr;
+white-space:pre;
+text-shadow:0 0 8px #00eaff;
+margin-bottom: 30px;
+">
+   ███████╗████████╗ █████╗ ███╗   ██╗██╗  ██╗██╗   ██╗
+   ██╔════╝╚══██╔══╝██╔══██╗████╗  ██║██║ ██╔╝╚██╗ ██╔╝
+   ███████╗   ██║   ███████║██╔██╗ ██║█████╔╝  ╚████╔╝
+   ╚════██║   ██║   ██╔══██║██║╚██╗██║██╔═██╗   ╚██╔╝
+   ███████║   ██║   ██║  ██║██║ ╚████║██║  ██╗   ██║
+   ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝   ╚═╝
+
+            STANKY-WebAssessor (Defensive-Only)
+     Legal Web Security Configuration & Analysis Framework
+</pre>
+
+
+<h1>تقرير STANKY-WebAssessor — Cyberpunk Edition</h1>
+
+<div class="section">
+<h2>معلومات عامة</h2>
+<p><b>الرابط:</b> https://www.theguardian.com</p>
+<p><b>HTTPS:</b> <span class='ok'>مفعل</span></p>
+<p><b>التقييم العام:</b> منخفض (0)</p>
+</div>
+
+<div class="section">
+<h2>الهيدرز الأمنية</h2>
+<ul>
+<li><b>Content-Security-Policy</b>: <span class='warn'>present</span> — </li><li><b>X-Frame-Options</b>: <span class='warn'>present</span> — </li><li><b>Strict-Transport-Security</b>: <span class='warn'>present</span> — </li><li><b>X-Content-Type-Options</b>: <span class='warn'>present</span> — </li><li><b>Referrer-Policy</b>: <span class='warn'>present</span> — </li></ul></div>
+<div class="section">
+<h2>التقنيات المكتشفة</h2>
+<ul>
+<li>react: <span class='bad'>لا</span></li><li>vue: <span class='bad'>لا</span></li><li>angular: <span class='bad'>لا</span></li><li>jquery: <span class='bad'>لا</span></li><li>bootstrap: <span class='bad'>لا</span></li><li>server: <span class='bad'>لا</span></li><li>x_powered_by: <span class='bad'>لا</span></li></ul></div>
+<div class="section">
+<h2>واجهات API</h2>
+<ul>
+<li>REST API: <span class=bad>لا</span></li><li>GraphQL: <span class=bad>لا</span></li></ul></div>
+<div class="section">
+<h2>احتمالية SQL Injection (Passive)</h2>
+<ul>
+<li class='ok'>✔ لا توجد مؤشرات SQL Injection</li></ul></div>
+<div class="section">
+<h2>احتمالية XSS (Passive)</h2>
+<ul>
+<li class='bad'>⚠ احتمالية XSS مرتفعة</li><li>انعكاس محتوى مشبوه: <script></li><li>انعكاس محتوى مشبوه: </script></li><li>انعكاس محتوى مشبوه: <img</li><li>انعكاس محتوى مشبوه: <svg</li><li>وجود JavaScript محتمل عبر النمط: <script>.*?</script></li><li>وجود JavaScript محتمل عبر النمط: on[a-z]+=.*?</li></ul></div>
+<div class="section">
+<h2>مؤشرات OWASP Top 10 (تحليل متقدم)</h2>
+<ul>
+<li class='warn'>⚠ Sensitive keywords found in body</li><li class='warn'>⚠ Admin-related content detected</li></ul></div>
+<div class="section">
+<h2>فحص Exploit-DB (تحليل سلبي)</h2>
+<ul>
+<li class='ok'>✔ لا توجد ثغرات Exploit-DB مطابقة</li></ul></div>
+<div class="section">
+<h2>صفحات الزاحف</h2>
+<ul>
+<li>https://www.theguardian.com — <span class='ok'>200</span></li><li>https://www.theguardian.com#maincontent — <span class='ok'>200</span></li><li>https://www.theguardian.com#navigation — <span class='ok'>200</span></li><li>https://www.theguardian.com/lifeandstyle/2025/nov/16/everything-i-wish-i-had-known-before-i-decided-to-freeze-my-eggs — <span class='ok'>200</span></li><li>https://www.theguardian.com/world/ng-interactive/2025/nov/16/how-britain-became-russia-villain-us-ukraine — <span class='ok'>200</span></li><li>https://www.theguardian.com/lifeandstyle/2025/nov/16/power-couples-on-romance-rows-and-who-does-the-housework — <span class='ok'>200</span></li><li>https://www.theguardian.com/commentisfree/2025/nov/16/margaret-atwood-grudge-therapy-memoir — <span class='ok'>200</span></li><li>https://www.theguardian.com/lifeandstyle/2025/nov/16/my-friend-only-talks-about-herself-annalisa-barbieri — <span class='ok'>200</span></li><li>https://www.theguardian.com/music/2025/nov/16/michael-jackson-comeback-legacy-abuse-allegations — <span class='ok'>200</span></li><li>https://www.theguardian.com/preference/edition/int — <span class='ok'>200</span></li><li>https://www.theguardian.com/preference/edition/uk — <span class='ok'>200</span></li><li>https://www.theguardian.com/preference/edition/us — <span class='ok'>200</span></li><li>https://www.theguardian.com/preference/edition/au — <span class='ok'>200</span></li><li>https://www.theguardian.com/preference/edition/eur — <span class='ok'>200</span></li><li>https://www.theguardian.com/ — <span class='ok'>200</span></li><li>https://www.theguardian.com/commentisfree — <span class='ok'>200</span></li><li>https://www.theguardian.com/sport — <span class='ok'>200</span></li><li>https://www.theguardian.com/culture — <span class='ok'>200</span></li><li>https://www.theguardian.com/lifeandstyle — <span class='ok'>200</span></li><li>https://www.theguardian.com/world — <span class='ok'>200</span></li><li>https://www.theguardian.com/us-news/us-politics — <span class='ok'>200</span></li><li>https://www.theguardian.com/uk-news — <span class='ok'>200</span></li><li>https://www.theguardian.com/environment/climate-crisis — <span class='ok'>200</span></li><li>https://www.theguardian.com/world/middleeast — <span class='ok'>200</span></li><li>https://www.theguardian.com/world/ukraine — <span class='ok'>200</span></li><li>https://www.theguardian.com/environment — <span class='ok'>200</span></li><li>https://www.theguardian.com/science — <span class='ok'>200</span></li><li>https://www.theguardian.com/global-development — <span class='ok'>200</span></li><li>https://www.theguardian.com/football — <span class='ok'>200</span></li><li>https://www.theguardian.com/technology — <span class='ok'>200</span></li><li>https://www.theguardian.com/business — <span class='ok'>200</span></li><li>https://www.theguardian.com/obituaries — <span class='ok'>200</span></li><li>https://www.theguardian.com/profile/editorial — <span class='ok'>200</span></li><li>https://www.theguardian.com/index/contributors — <span class='ok'>200</span></li><li>https://www.theguardian.com/tone/cartoons — <span class='ok'>200</span></li><li>https://www.theguardian.com/type/video+tone/comment — <span class='ok'>200</span></li><li>https://www.theguardian.com/tone/letters — <span class='ok'>200</span></li><li>https://www.theguardian.com/sport/cricket — <span class='ok'>200</span></li><li>https://www.theguardian.com/sport/rugby-union — <span class='ok'>200</span></li><li>https://www.theguardian.com/sport/tennis — <span class='ok'>200</span></li></ul></div></body></html>
